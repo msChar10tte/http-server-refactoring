@@ -1,0 +1,10 @@
+/.idea
+/.mvn
+/target
+.mvn/wrapper/maven-wrapper.jar
+.project
+.classpath
+.settings
+*.iml
+*.ipr
+*.iws
